@@ -40,7 +40,8 @@ This is a portfolio project. All demo people and records are fictional.
 
 ## Gamification rules (rehab-appropriate)
 
-- XP only for prescribed tasks: **10 XP** per completed exercise, **+20 XP** when the day's session is finished.
+- XP only for prescribed tasks: **10 XP** per completed exercise, **5 XP** for a partially completed one,
+  **0 XP** for a skipped one, and **+20 XP** when the day's session is finished.
   There is no way to earn XP for extra exercise.
 - **Stopping because of symptoms** earns no task XP but still finishes the session (bonus + streak),
   so there is no reason to push through pain.
@@ -183,7 +184,7 @@ What the owner has to set up outside the code: **docs/GO_LIVE_CHECKLIST.md**.
 | Command (folder) | What it runs |
 |---|---|
 | `npm run test:db:prepare` (server) | creates, marks and migrates the isolated test DB (`localhost:5433/rehabquest_test`) |
-| `npm test` (server) | 57 API/unit tests against that DB |
+| `npm test` (server) | about 180 API/unit tests in 21 files, against that DB |
 | `npm run build` (server, client) | TypeScript build / production bundle |
 | `npm run lint` (client) | ESLint with typescript-eslint |
 | `npm run test:e2e` (client) | Playwright: full workflow on desktop + mobile; starts its own API on :3100 with its own DB `rehabquest_e2e` |

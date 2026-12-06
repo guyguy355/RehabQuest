@@ -1,5 +1,8 @@
 # Validation
 
+> This file records the run of 2026-10-12. The test suite has grown since then (about 180 server tests in
+> 21 files, 23 browser tests), so the counts below describe that run, not the current suite.
+
 Environment used: Windows 11, Node.js 24.14, npm 11.9, PostgreSQL 16 (Docker Engine inside WSL 2 Ubuntu 22.04,
 ports forwarded to Windows), Chromium via Playwright 1.55. Date of the run: 2026-10-12.
 
